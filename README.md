@@ -6,11 +6,11 @@ Besides travelling and working on science experiments, I like to work on open so
 I also maintain a bliki at [prinsfrank.nl](https://prinsfrank.nl), where I write about my daily encounters. You can see my 5 most recent posts below;
 
 <!--START_SECTION:feed-->
-* [LLM Agents &amp;amp; Full User Privileges. A silent security crisis](https:&#x2F;&#x2F;prinsfrank.nl&#x2F;2026&#x2F;08&#x2F;18&#x2F;LLM-Agents-and-Full-User-Privileges-A-silent-security-crisis)
-* [LLMs; The Ultimate Corporate Surveillance Tool](https:&#x2F;&#x2F;prinsfrank.nl&#x2F;2026&#x2F;07&#x2F;09&#x2F;LLMs-the-ultimate-corporate-surveillance-tool)
-* [Writing a PDF parser in PHP from scratch](https:&#x2F;&#x2F;prinsfrank.nl&#x2F;2026&#x2F;03&#x2F;21&#x2F;Writing-a-PDF-parser-in-PHP-from-scratch)
-* [The Treasury, Petra - recreated with LEGO](https:&#x2F;&#x2F;prinsfrank.nl&#x2F;2025&#x2F;08&#x2F;03&#x2F;The-Treasury-Petra-Recreated-With-LEGO)
-* [You can now find me on YouTube](https:&#x2F;&#x2F;prinsfrank.nl&#x2F;2024&#x2F;07&#x2F;18&#x2F;Now-also-on-youtube)
+* [LLM Agents &amp; Full User Privileges. A silent security crisis](https://prinsfrank.nl/2026/08/18/LLM-Agents-and-Full-User-Privileges-A-silent-security-crisis)
+* [LLMs; The Ultimate Corporate Surveillance Tool](https://prinsfrank.nl/2026/07/09/LLMs-the-ultimate-corporate-surveillance-tool)
+* [Writing a PDF parser in PHP from scratch](https://prinsfrank.nl/2026/03/21/Writing-a-PDF-parser-in-PHP-from-scratch)
+* [The Treasury, Petra - recreated with LEGO](https://prinsfrank.nl/2025/08/03/The-Treasury-Petra-Recreated-With-LEGO)
+* [You can now find me on YouTube](https://prinsfrank.nl/2024/07/18/Now-also-on-youtube)
 <!--END_SECTION:feed-->
 
 <details>
